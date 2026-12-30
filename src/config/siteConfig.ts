@@ -60,9 +60,13 @@ export interface BuildStep {
 
 export const SITE_CONFIG = {
   brand: 'HAMIDDEV',
+  owner: {
+    ar: 'حامد جسار (Hamid Jassar)',
+    en: 'Hamid Jassar',
+  },
   email: 'hello@hamiddev.studio',
   socials: {
-    github: 'https://github.com/',
+    github: 'https://github.com/devhamid24-blip',
     linkedin: 'https://linkedin.com/',
     x: 'https://x.com/',
   },
@@ -390,6 +394,8 @@ export const SITE_CONFIG = {
       },
       tools: [
         { id: 'csharp', label: 'C#' },
+        { id: 'java', label: 'Java' },
+        { id: 'dart', label: 'Dart' },
         { id: 'flutter', label: 'Flutter' },
         { id: 'react', label: 'React' },
         { id: 'typescript', label: 'TypeScript' },
@@ -398,6 +404,7 @@ export const SITE_CONFIG = {
         { id: 'oracle-db', label: 'Oracle Database' },
         { id: 'html', label: 'HTML' },
         { id: 'css', label: 'CSS' },
+        { id: 'git-github', label: 'Git & GitHub' },
       ],
     },
     {
