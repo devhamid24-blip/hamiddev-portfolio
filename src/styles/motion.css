@@ -1,0 +1,145 @@
+/* ============================================================
+   Motion Graphics, Logo Intro Loader, Keyframes & Reveals
+   ============================================================ */
+
+/* Animated Logo Intro Curtain */
+.intro-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-intro);
+  background:
+    radial-gradient(60% 50% at 50% 42%, rgba(200, 255, 62, 0.08), transparent 62%),
+    var(--petrol-950);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.65s var(--ease-cinematic), transform 0.85s var(--ease-cinematic);
+}
+
+.intro-curtain.is-done {
+  opacity: 0;
+  transform: translateY(-4%);
+  pointer-events: none;
+}
+
+.intro-inner {
+  width: min(360px, 84vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.intro-logo-wrap svg {
+  width: 78px;
+  height: 78px;
+}
+
+.intro-logo-wrap .draw-stroke {
+  stroke-dasharray: 220;
+  stroke-dashoffset: 220;
+  animation: drawLogo 1s var(--ease-cinematic) forwards;
+}
+
+.intro-logo-wrap .pop-fill {
+  opacity: 0;
+  transform-origin: center;
+  animation: popIn 0.6s 0.35s var(--ease-snap) forwards;
+}
+
+.intro-wordmark {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.24em;
+  color: var(--silver-100);
+}
+
+.intro-bar {
+  width: 100%;
+  height: 2px;
+  border-radius: 99px;
+  background: rgba(232, 226, 214, 0.14);
+  overflow: hidden;
+}
+
+#intro-progress {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--coral-500), var(--lime-500));
+  transition: width 0.25s ease-out;
+}
+
+.intro-meta {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.64rem;
+  color: var(--text-muted);
+}
+
+.intro-skip {
+  color: var(--lime-500);
+  font-size: 0.66rem;
+}
+
+.intro-skip:hover {
+  text-decoration: underline;
+}
+
+/* Scroll Reveals */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.78s var(--ease-cinematic), transform 0.78s var(--ease-cinematic);
+}
+
+.reveal-up.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Keyframes */
+@keyframes drawLogo {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.75); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes floatPhone {
+  0%, 100% { translate: 0 0px; }
+  50% { translate: 0 -12px; }
+}
+
+@keyframes pulseNode {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.18); opacity: 1; }
+}
+
+@keyframes dashFlow {
+  to { stroke-dashoffset: -40; }
+}
+
+.svg-flow {
+  stroke-dasharray: 6 6;
+  animation: dashFlow 2.4s linear infinite;
+}
+
+.svg-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pulseNode 2.8s ease-in-out infinite;
+}

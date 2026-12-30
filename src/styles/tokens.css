@@ -1,0 +1,99 @@
+/* ============================================================
+   HAMIDDEV — Exclusive Design System Tokens
+   Deep Petrol • Midnight Plum • Champagne Silver • Electric Lime • Burnt Coral
+   ============================================================ */
+
+:root {
+  /* Core Brand Palette */
+  --petrol-950: #051317;
+  --petrol-900: #071A1F;
+  --petrol-800: #0C252C;
+  --petrol-700: #11323B;
+  --petrol-600: #194550;
+
+  --plum-950: #120B17;
+  --plum-900: #180F1E;
+  --plum-800: #24162D;
+  --plum-700: #332040;
+
+  --silver-100: #F4EFE6;
+  --silver-200: #E8E2D6;
+  --silver-300: #C9C1B2;
+  --silver-400: #9C968B;
+  --silver-500: #76746F;
+
+  --lime-400: #D7FF6E;
+  --lime-500: #C8FF3E;
+  --lime-glow: rgba(200, 255, 62, 0.22);
+
+  --coral-400: #F17B60;
+  --coral-500: #E25B3D;
+  --coral-glow: rgba(226, 91, 61, 0.22);
+
+  /* Semantic Tokens */
+  --bg-primary: var(--petrol-900);
+  --bg-alt: var(--plum-900);
+  --surface-glass: rgba(12, 37, 44, 0.62);
+  --surface-glass-strong: rgba(8, 26, 31, 0.86);
+  --surface-elevated: rgba(232, 226, 214, 0.045);
+
+  --border-subtle: rgba(232, 226, 214, 0.10);
+  --border-medium: rgba(232, 226, 214, 0.18);
+  --border-lime: rgba(200, 255, 62, 0.35);
+  --border-coral: rgba(226, 91, 61, 0.38);
+
+  --text-primary: var(--silver-200);
+  --text-secondary: var(--silver-300);
+  --text-muted: var(--silver-400);
+  --text-ink: var(--petrol-950);
+
+  /* Typography */
+  --font-ar: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  --font-en: 'Space Grotesk', system-ui, sans-serif;
+  --font-display: 'Syne', 'Space Grotesk', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Fluid Type Scale */
+  --fs-hero: clamp(2.4rem, 5.2vw, 4.9rem);
+  --fs-h2: clamp(1.85rem, 3.4vw, 3.25rem);
+  --fs-h3: clamp(1.25rem, 2vw, 1.85rem);
+  --fs-lead: clamp(1rem, 1.35vw, 1.2rem);
+  --fs-body: 0.98rem;
+  --fs-small: 0.85rem;
+  --fs-micro: 0.72rem;
+
+  /* Layout & Spacing */
+  --container-max: 1320px;
+  --gutter: clamp(1.15rem, 3.2vw, 2.5rem);
+  --section-py: clamp(4.75rem, 9vw, 8.5rem);
+  --header-h: 76px;
+
+  /* Radii */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* Elevation */
+  --shadow-glass: 0 24px 70px -24px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(232, 226, 214, 0.08);
+  --shadow-phone: 0 38px 90px -20px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(232, 226, 214, 0.14);
+
+  /* Motion */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 220ms;
+  --dur-mid: 420ms;
+  --dur-slow: 750ms;
+
+  /* Z-index Scale */
+  --z-bg: 0;
+  --z-content: 2;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-lightbox: 95;
+  --z-intro: 120;
+  --z-cursor: 140;
+}

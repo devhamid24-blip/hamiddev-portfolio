@@ -1,0 +1,19 @@
+{
+  "name": "hamiddev-portfolio",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "HAMIDDEV — Creative Developer & Digital Systems Portfolio (Bilingual AR/EN)",
+  "scripts": {
+    "dev": "vite --port 5173 --host",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --host"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}
